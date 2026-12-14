@@ -18,8 +18,10 @@ Node.js, Express, MongoDB (Atlas), Mongoose, JWT, bcryptjs
 - POST /api/auth/login
 - GET /api/plans
 - POST /api/plans (ADMIN only)
-- POST /api/subscriptions (USER)
-- GET /api/subscriptions (ADMIN: all subscriptions, USER: own)
+- POST /api/subscriptions (USER) - subscribe to a plan
+- GET /api/subscriptions/me (USER) - view own subscription status
+- PATCH /api/subscriptions/me/cancel (USER) - cancel own subscription
+- GET /api/subscriptions (ADMIN) - view all user subscriptions
 
 All endpoints except register and login require header: Authorization: Bearer <token>
 
