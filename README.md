@@ -38,3 +38,8 @@ A user can have only one active subscription. If a user already has an active su
 2. npm install
 3. Copy .env.example to .env and fill in the values
 4. npm run dev
+
+
+## Test Accounts
+- USER: demouser@test.com / User@12345
+- ADMIN: admindemo@test.com / Admin@12345
